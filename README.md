@@ -1,4 +1,6 @@
-# IA-ML H-Bit Sprint 4 — CNN para Reconhecimento Facial (Care Plus)
+# H-Bit
+
+## IA-ML Sprint 4 — CNN para Reconhecimento Facial (Care Plus)
 
 Projeto da Sprint 4 da disciplina de **Inteligência Artificial e Machine Learning**
 (FIAP — Engenharia de Software) para o parceiro **Care Plus** (saúde e planos médicos).
