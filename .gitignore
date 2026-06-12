@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+data/raw/
+data/cache/
+*.pt
+*.pth
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# NUNCA commitar a kaggle.json real (chave de API privada).
+kaggle.json
+assets/kaggle.json
+!assets/kaggle.json.template

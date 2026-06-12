@@ -1,0 +1,14 @@
+{
+  "dataset": "HACER ImageFolder (data/hacer_emotion)",
+  "model": "resnet18",
+  "device": "cpu",
+  "epochs": 25,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "seed": 42,
+  "num_classes": 5,
+  "trainable_params": 11179077,
+  "best_val_acc": 0.410958904109589,
+  "test_acc": 0.5285714285714286,
+  "elapsed_sec": 77.2083683013916
+}

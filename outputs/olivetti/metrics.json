@@ -1,0 +1,14 @@
+{
+  "dataset": "Olivetti Faces (sklearn) - modo demo",
+  "model": "facecnn",
+  "device": "cpu",
+  "epochs": 60,
+  "batch_size": 32,
+  "lr": 0.003,
+  "seed": 42,
+  "num_classes": 40,
+  "trainable_params": 399080,
+  "best_val_acc": 0.975,
+  "test_acc": 0.95,
+  "elapsed_sec": 50.063928842544556
+}
